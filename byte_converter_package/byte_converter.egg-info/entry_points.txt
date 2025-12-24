@@ -1,0 +1,2 @@
+[console_scripts]
+bytes = byte_converter.cli:convert

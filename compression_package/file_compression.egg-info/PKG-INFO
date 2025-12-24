@@ -1,0 +1,73 @@
+Metadata-Version: 2.1
+Name: file-compression
+Version: 0.1.0
+Summary: Python文件压缩工具，支持文件分片压缩和合并解压
+Home-page: https://github.com/yourusername/file-compression
+Author: Your Name
+Author-email: your.email@example.com
+License: MIT
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.6
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Topic :: Software Development :: Libraries :: Python Modules
+Classifier: Topic :: System :: Archiving :: Compression
+Classifier: Topic :: Utilities
+Requires-Python: >=3.6
+Description-Content-Type: text/markdown
+Provides-Extra: dev
+
+# Python Compression Tool
+
+Python文件压缩工具，支持大文件分片压缩和解压功能。
+
+## 安装
+
+```bash
+pip install -e .
+```
+
+## 使用示例
+
+### 文件压缩
+
+```python
+from compression import compress_file, decompress_file
+
+# 压缩文件
+result = compress_file("large_file.txt", max_size="1 MB")
+
+# 解压缩文件
+decompress_file("large_file.txt.gz")
+```
+
+## 命令行接口
+
+```bash
+# 压缩文件
+compress large_file.txt --max-size "1 MB"
+
+# 解压缩文件
+decompress large_file.txt.gz
+```
+
+## 功能特性
+
+- ✅ 支持大文件分片压缩
+- ✅ 将分片文件存储在`-(zip())`后缀文件夹中
+- ✅ 使用三位数编号确保分片文件排序正确
+- ✅ 支持单文件解压和分片合并解压
+- ✅ 支持命令行接口操作
+
+## 贡献
+
+欢迎提交问题和拉取请求！
+
+## 许可证
+
+MIT License

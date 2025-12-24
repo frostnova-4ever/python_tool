@@ -1,0 +1,12 @@
+README.md
+setup.py
+compression/__init__.py
+compression/cli.py
+compression/compression_module.py
+compression/decompression_module.py
+file_compression.egg-info/PKG-INFO
+file_compression.egg-info/SOURCES.txt
+file_compression.egg-info/dependency_links.txt
+file_compression.egg-info/entry_points.txt
+file_compression.egg-info/requires.txt
+file_compression.egg-info/top_level.txt

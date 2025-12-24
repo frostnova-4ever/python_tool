@@ -1,0 +1,68 @@
+Metadata-Version: 2.1
+Name: byte-converter
+Version: 0.1.0
+Summary: Python字节单位转换工具，支持十进制和二进制前缀单位
+Home-page: https://github.com/yourusername/byte-converter
+Author: Your Name
+Author-email: your.email@example.com
+License: MIT
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.6
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Topic :: Software Development :: Libraries :: Python Modules
+Classifier: Topic :: Utilities
+Requires-Python: >=3.6
+Description-Content-Type: text/markdown
+Provides-Extra: dev
+
+# Byte Converter
+
+Python字节单位转换工具，支持十进制和二进制前缀单位。
+
+## 安装
+
+```bash
+pip install -e .
+```
+
+## 使用示例
+
+### 字节转换
+
+```python
+from byte_converter import to_bytes, recognize_bytes
+
+# 将字符串转换为字节数
+bytes_value = to_bytes("1.5 MB")  # 返回1572864
+bytes_value = to_bytes("1 KiB")  # 返回1024
+
+# 自动识别合适的单位显示
+formatted = recognize_bytes(1572864)  # 返回"1.50 MB"
+
+# 转换为指定单位
+formatted = recognize_bytes(1572864, "KiB")  # 返回"1536.00 KiB"
+```
+
+## 命令行接口
+
+```bash
+# 字节转换
+bytes 1.5 MB
+
+# 转换为指定单位
+bytes 1.5 MB --to KiB
+```
+
+## 贡献
+
+欢迎提交问题和拉取请求！
+
+## 许可证
+
+MIT License
